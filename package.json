@@ -4,13 +4,17 @@
   "description": "Example on multiple microservices built in node.js",
   "main": "index.js",
   "scripts": {
-    "launch-dev": "concurrently \"cd catalog && nodemon server\" \"cd payment && nodemon server\" \"cd image-bucket && nodemon server\" \"cd storefront/src && vue serve\""
+    "launch-dev": "concurrently \"cd catalog && nodemon server\" \"cd payment && nodemon server\" \"cd image-bucket && nodemon server\" \"cd storefront && npm run serve\""
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "concurrently": "^5.2.0",
+    "@koa/cors": "^5.0.0",
+    "@koa/router": "^15.7.1",
+    "concurrently": "^10.1.0",
+    "dotenv": "^18.0.10",
     "koa": "^3.0.3",
+    "lowdb": "^1.0.0",
     "nodemon": "^3.1.14"
   }
 }

@@ -10,7 +10,7 @@
   "keywords": [],
   "description": "",
   "dependencies": {
-    "dotenv": "^8.2.0",
-    "static-server": "^2.2.1"
+    "dotenv": "^18.0.10",
+    "static-server": "^3.0.0"
   }
 }
